@@ -5,4 +5,3 @@ It installs per user with no administrator rights, and it updates itself from th
 
 **Download:** [the latest release](https://github.com/KevinLiang-Github/release-desk-releases/releases/latest) - run `ReleaseDesk_<version>_x64-setup.exe`.
 
-Every release is signed. The app only installs an update signed with the team's private signing key, and if that key or its password is lost, no installed copy can update itself again and everyone must reinstall by hand.
